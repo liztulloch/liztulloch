@@ -5,7 +5,7 @@
 
 I'm a CS student with software engineering internship experience at **GoDaddy**, where I've worked with backend systems, cloud technologies, and engineering tooling. I enjoy turning complex problems into reliable, approachable software.
 
-> 🌸 Currently exploring new-grad software engineering opportunities.
+> Currently exploring new-grad software engineering opportunities.
 
 ### A little about my work
 
