@@ -1,11 +1,11 @@
-# Hi, I'm Elizabeth 🌷
+# Hi, I'm Elizabeth 
 
 **Computer Science @ University of Georgia** · Graduating May 2027  
 **Software engineering** · Backend systems · Thoughtful, user-centered products
 
 I'm a CS student with software engineering internship experience at **GoDaddy**, where I've worked with backend systems, cloud technologies, and engineering tooling. I enjoy turning complex problems into reliable, approachable software.
 
-> 🌸 Currently exploring new-grad software engineering opportunities, especially in New York City.
+> 🌸 Currently exploring new-grad software engineering opportunities.
 
 ### A little about my work
 
@@ -24,5 +24,3 @@ Built with Python, financial-data APIs, and retrieval-augmented generation to su
 ### Let's connect
 
 [GitHub](https://<scrubbed-url-domain>/liztulloch) · [MoviesSWE contributions](https://<scrubbed-url-domain>/liztulloch/MoviesSWE/blob/main/docs/ELIZABETH_CONTRIBUTIONS.md)
-
-<sub>♡ Building useful things, one thoughtful detail at a time.</sub>
